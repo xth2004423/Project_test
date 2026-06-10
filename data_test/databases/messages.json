@@ -1,0 +1,5 @@
+[
+  {"id":1000, "conversation_id":100, "sender_id":1, "receiver_id":10, "message_type":"text", "created_at":"2026-05-28T09:29:57Z", "payload_json":"{\"text\":\"Hello Bob\"}"},
+  {"id":1001, "conversation_id":100, "sender_id":10, "receiver_id":1, "message_type":"image", "created_at":"2026-05-28T09:30:10Z", "payload_json":"{\"path\":\"files/attachments/ab/cd/image.jpg\",\"text\":\"an image\"}"},
+  {"id":1002, "conversation_id":100, "sender_id":1, "receiver_id":10, "message_type":"document", "created_at":"2026-05-28T09:31:00Z", "payload_json":"{\"path\":\"files/attachments/ab/cd/doc.pdf\",\"text\":\"a doc\"}"}
+]

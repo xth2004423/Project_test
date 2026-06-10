@@ -1,0 +1,8 @@
+<profile>
+<string name="account">user_demo</string>
+<string name="nickname">Demo User</string>
+<string name="phoneNumber">13800000000</string>
+<string name="email">demo@example.com</string>
+<string name="gender">1</string>
+<string name="age">28</string>
+</profile>

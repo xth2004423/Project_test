@@ -1,0 +1,4 @@
+[
+  {"message_id":1001, "relative_path":"files/attachments/ab/cd/image.jpg", "filename":"image.jpg", "size_bytes":1234, "content_hash":"hash1", "media_kind":"image"},
+  {"message_id":1002, "relative_path":"files/attachments/ab/cd/doc.pdf", "filename":"doc.pdf", "size_bytes":2345, "content_hash":"hash2", "media_kind":"document"}
+]

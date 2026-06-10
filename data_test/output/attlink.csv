@@ -1,0 +1,3 @@
+aid,lid,filename,hash,size,type
+1,2,image.jpg,a6a8f4630bd665be25d622e90222321c,20,image
+2,3,doc.pdf,1d0fee105b26c54fd64762fe69bb576a,18,document
